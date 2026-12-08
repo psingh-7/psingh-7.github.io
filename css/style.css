@@ -1,10 +1,10 @@
 :root {
-    --primaryText: #1e293b;
-    --secondaryText: #fbbf24;
-    --primary: rgba(96, 165, 250, .65);
-    --secondary: rgba(251, 191, 36, .75);
-    --buttonHover: rgba(96, 165, 250, .40);
-    --smallButtonHover: rgba(0, 0, 0, .15);
+    --primaryText: #fff;
+    --secondaryText: #ffb88c;
+    --primary: rgba(24, 52, 70, .80);
+    --secondary: rgba(150, 56, 86, .85);
+    --buttonHover: rgba(24, 52, 70, .60);
+    --smallButtonHover: rgba(0, 0, 0, .35);
 }
 
 html {
@@ -26,7 +26,7 @@ body {
     min-height: 100%;
     /* The image used for the site background. Try changing skyscape.jpg to stars.jpg. Put a replacement photo in the images folder and, in line 21 below, replace skyscape.jpg with yourbackgroundfilename.jpg */
     /* The linear gradient darkens the image, like putting a sunglasses lens on top of it. If you want to darken the image even more, change 0.1 (both times) to 0.3 or higher */
-    background: linear-gradient(rgba(0, 0, 0, 0.1), rgba(0, 0, 0, 0.1)), url(../images/background.png);
+    background: linear-gradient(rgba(0, 0, 0, 0.38), rgba(0, 0, 0, 0.38)), url(../images/background-unsplash.jpg);
     /* Prevents the browser from repeating or "tiling" the background image */
     background-repeat: no-repeat;
     background-position: center;
@@ -133,6 +133,11 @@ img {
 
 .button.highlight {
     background-color: var(--secondary);
+}
+
+.links-container>a.button {
+    display: block;
+    margin: 0 auto .5em auto;
 }
 
 .button:active,
